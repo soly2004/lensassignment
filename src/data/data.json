@@ -1,0 +1,346 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "slug": "mastering-golden-hour-photography",
+      "title": "Mastering Golden Hour Photography: A Comprehensive Guide",
+      "excerpt": "Learn how to capture stunning photos during the golden hour with professional tips on lighting and composition.",
+      "content": "The golden hour is the most magical time for photography. That short window after sunrise and before sunset where the light is soft, warm, and enchanting.\n\n## Why Golden Hour?\n\nLight during this time has unique qualities: long soft shadows, warm golden colors, and low contrast that makes everything look beautiful. Portraits gain a natural glow and landscapes turn into artistic paintings.\n\n## Preparation\n\nPlan your shoot in advance. Use apps like PhotoPills to find the exact golden hour time for your location. Arrive 30 minutes early to choose the best angle.\n\n## Camera Settings\n\nUse a low ISO for minimal noise. The aperture depends on what you want: f/1.8-f/2.8 for portraits with a blurry background, or f/8-f/11 for sharp landscapes.\n\n## Artistic Composition\n\nPlace the sun behind your subject for a magical backlighting effect. Or use it as a side light to highlight texture and depth.\n\n## Conclusion\n\nGolden hour is a gift to photographers. Use it well and you'll get unforgettable photos characterized by their natural beauty.",
+      "category": "Lighting",
+      "author": {
+        "name": "Salem Ahmed",
+        "avatar": "...",
+        "role": "Professional Photographer"
+      },
+      "image": "/sunset.jpg",
+      "date": "2026-01-15",
+      "readTime": "8 min read",
+      "featured": true,
+      "tags": ["Lighting", "Golden Hour", "Outdoor Photography"]
+    },
+    {
+      "id": 2,
+      "slug": "portrait-photography-secrets",
+      "title": "Portrait Photography Secrets: How to Capture the Soul",
+      "excerpt": "Discover professional techniques for capturing expressive portraits that reveal the subject's true character.",
+      "content": "Portrait photography is the art of capturing the human essence in a single image. Not just documenting features, but revealing the story behind the eyes.\n\n## Connecting with the Subject\n\nBefore you pick up the camera, talk to the person. Make them feel comfortable. A genuine smile and a natural look only come when the subject trusts you.\n\n## Choosing the Right Lens\n\n85mm and 50mm lenses are classics for portraiture. They provide ideal feature compression and a beautiful blurry background.\n\n## Natural Lighting\n\nA large window is a portrait photographer's best friend. Place the subject at a 45-degree angle from the window for great 3D lighting.\n\n## Focus on the Eyes\n\nThe eyes are the window to the soul. Always make sure the eyes are sharp and focused. Use a single focus point on the eye closest to the camera.\n\n## Background and Composition\n\nChoose a simple background that isn't distracting. Use the rule of thirds to place the eyes at power points.\n\n## Conclusion\n\nA successful portrait tells a story. When you combine technique with human connection, you create timeless images.",
+      "category": "Portrait",
+      "author": {
+        "name": "Mohamed Ali",
+        "avatar": "...",
+        "role": "Portrait Photographer"
+      },
+      "image": "/portrait.jpg",
+      "date": "2026-01-12",
+      "readTime": "6 min read",
+      "featured": true,
+      "tags": ["Portrait", "People Photography", "Natural Light"]
+    },
+    {
+      "id": 3,
+      "slug": "landscape-photography-guide",
+      "title": "Landscape Photography Guide: From Beginner to Pro",
+      "excerpt": "Explore stunning landscape photography techniques and how to capture nature's beauty through your lens.",
+      "content": "Landscape photography is a journey into the heart of nature. It's an art that requires patience, planning, and an artistic eye to see beauty everywhere.\n\n## Essential Gear\n\nA sturdy tripod is necessary for sharp images. A wide-angle lens (16-35mm) is ideal for capturing vast scenes. ND and Polarizer filters will open new creative horizons for you.\n\n## Timing\n\nBlue hour and golden hour are the best times. The light is soft and colors are rich. Don't be afraid to shoot in dramatic weather—clouds and storms add character to the image.\n\n## Artistic Composition\n\nLook for interesting foreground elements. A rock, a flower, or a path leading the eye toward the background. Use leading lines to create depth in the image.\n\n## Camera Settings\n\nf/8-f/16 aperture for sharpness from foreground to background. ISO as low as possible. Use Live View and zoom for precise manual focus.\n\n## Post-Processing\n\nShoot in RAW for maximum editing flexibility. Gently adjusting light and color highlights the beauty of the scene without overdoing it.\n\n## Conclusion\n\nLandscape photography teaches you meditation and patience. Every photo is a memory from an unforgettable journey.",
+      "category": "Landscape",
+      "author": {
+        "name": "Ibrahim Hassan",
+        "avatar": "...",
+        "role": "Nature Photographer"
+      },
+      "image": "/beautiful-nature-mountain-scenery-with-flowers-free-photo.webp",
+      "date": "2026-01-10",
+      "readTime": "10 min read",
+      "featured": true,
+      "tags": ["Landscape", "Outdoor Photography", "Nature"]
+    },
+    {
+      "id": 4,
+      "slug": "camera-settings-basics",
+      "title": "Camera Settings Basics: The Exposure Triangle",
+      "excerpt": "Understand the relationship between aperture, shutter speed, and ISO for full control over your photos.",
+      "content": "The exposure triangle is the foundation of every successful photo. Understanding these three elements frees you from automatic mode and gives you full creative control.\n\n## Aperture\n\nAperture controls the amount of light and depth of field. Small numbers (f/1.4, f/2.8) mean a larger opening, more light, and a blurry background. Large numbers (f/11, f/16) mean more sharpness throughout the image.\n\n## Shutter Speed\n\nShutter speed controls motion freeze. 1/500 second freezes athletes, 1/60 is suitable for static subjects, and slow speeds create creative blur effects.\n\n## ISO Sensitivity\n\nISO is the sensor's sensitivity to light. ISO 100-400 for good lighting, higher for low light. As ISO increases, noise (grain) in the image increases.\n\n## Balancing the Three\n\nThese elements are interconnected. If you increase one, you must adjust the others to maintain correct exposure. Practice manual mode until this relationship becomes natural.\n\n## Practical Tips\n\nStart with Aperture Priority mode (Av/A) to control depth of field, or Shutter Priority (Tv/S) to control motion.\n\n## Conclusion\n\nMastering the exposure triangle opens a world of creativity. Practice daily and these settings will become second nature.",
+      "category": "Techniques",
+      "author": {
+        "name": "Dawood Khaled",
+        "avatar": "...",
+        "role": "Photography Instructor"
+      },
+      "image": "/green.avif",
+      "date": "2026-01-08",
+      "readTime": "7 min read",
+      "featured": false,
+      "tags": ["Camera Settings", "Beginners", "Techniques"]
+    },
+    {
+      "id": 5,
+      "slug": "photo-composition-rules",
+      "title": "Composition Rules: How to Make Your Photos More Attractive",
+      "excerpt": "Learn the basic composition rules used by professional photographers to create visually impactful images.",
+      "content": "Composition is the difference between an ordinary photo and an exceptional one. It’s how elements are arranged within the frame to guide the viewer’s eye and convey your message.\n\n## Rule of Thirds\n\nDivide the frame into nine equal parts with two horizontal and two vertical lines. Place important elements on these lines or their intersections for a pleasing visual balance.\n\n## Leading Lines\n\nUse natural lines in the scene—a road, a river, a fence—to lead the viewer’s eye toward the main subject.\n\n## Frame within a Frame\n\nUse foreground elements as a natural frame: a door, a window, tree branches. This adds depth and focuses attention.\n\n## Symmetry and Patterns\n\nSymmetry creates a sense of calm and balance. Repeating patterns attract the eye. Breaking a pattern creates a strong point of interest.\n\n## Negative Space\n\nDon’t be afraid of emptiness. Empty space around the subject can be as powerful as the subject itself.\n\n## Breaking the Rules\n\nKnow the rules well, then break them consciously. Sometimes an unconventional photo has the strongest impact.\n\n## Conclusion\n\nComposition is a skill that develops with practice. Shoot often, study the work of great photographers, and develop your artistic eye.",
+      "category": "Techniques",
+      "author": {
+        "name": "Laith Mahmoud",
+        "avatar": "...",
+        "role": "Visual Artist"
+      },
+      "image": "/beautiful-nature-mountain-scenery-with-flowers-free-photo.webp",
+      "date": "2026-01-05",
+      "readTime": "9 min read",
+      "featured": false,
+      "tags": ["Composition", "Photography Rules", "Art"]
+    },
+    {
+      "id": 6,
+      "slug": "mobile-photography-tips",
+      "title": "Mobile Photography: How to Take Professional Photos with Your Phone",
+      "excerpt": "Discover how to turn your smartphone into a powerful photography tool with these tips and techniques.",
+      "content": "The best camera is the one you have with you. Your smartphone can capture amazing photos if you know how to use it correctly.\n\n## Clean the Lens\n\nThe simplest and most important tip. A dirty lens causes blur and loss of contrast. Wipe it with a soft cloth before every shoot.\n\n## Use Natural Light\n\nPhone cameras shine in good lighting. Shoot near windows or outside. Avoid harsh direct light.\n\n## Steady Your Hand\n\nShake is the enemy of a sharp photo. Hold the phone with both hands, tuck your elbows against your body, or use a small tripod.\n\n## Avoid Digital Zoom\n\nDigital zoom loses quality. Instead, get closer to your subject or crop the photo later.\n\n## Try Photography Apps\n\nApps like Lightroom Mobile and VSCO provide manual control and powerful editing tools. Shoot in RAW if your phone supports it.\n\n## Composition Matters\n\nEnable the rule of thirds grid in camera settings. Apply the same composition rules you use with a professional camera.\n\n## Conclusion\n\nYour phone is a powerful creative tool. Skill and an artistic eye are more important than equipment. Shoot every day and watch your progress.",
+      "category": "Equipment",
+      "author": {
+        "name": "Jamal Abdullah",
+        "avatar": "...",
+        "role": "Photographer & Tech Reviewer"
+      },
+      "image": "/sunset.jpg",
+      "date": "2026-01-03",
+      "readTime": "8 min read",
+      "featured": false,
+      "tags": ["Mobile Photography", "Tips", "Beginners"]
+    },
+    {
+      "id": 7,
+      "slug": "night-photography-techniques",
+      "title": "Night and Star Photography: Your Guide to Capturing the Night Sky",
+      "excerpt": "Learn how to photograph stars, the Milky Way, and enchanting night landscapes with these advanced techniques.",
+      "content": "Night photography is a magical world full of challenges and rewards. When the city sleeps, the sky wakes up with millions of stars waiting for your lens.\n\n## Necessary Gear\n\nA camera with good high ISO performance is essential. A fast lens (f/1.4-f/2.8) allows as much light in as possible. A sturdy, stable tripod is indispensable.\n\n## Shooting Settings\n\nStart with ISO 1600-3200, aperture f/2.8 or wider, and a shutter speed of 15-25 seconds. Use the 500 rule to avoid star trails: divide 500 by the focal length to get the maximum exposure time.\n\n## Focusing in the Dark\n\nAutofocus doesn't work in the dark. Use manual focus on a bright star or a distant light. Zoom in on the screen to ensure sharpness.\n\n## Choosing a Location\n\nStay away from city light pollution. Use apps like Dark Sky Finder to find dark spots. A new moon is the best time for star photography.\n\n## Photo Processing\n\nRAW photos are necessary. Lift shadows, adjust white balance, and increase contrast. Software like Lightroom and Photoshop are essential.\n\n## Conclusion\n\nNight photography requires patience and experimentation. But when you see the Milky Way in your first photo, you'll realize it was all worth it.",
+      "category": "Lighting",
+      "author": {
+        "name": "Khaled Al-Faisal",
+        "avatar": "...",
+        "role": "Astrophotographer"
+      },
+      "image": "/sunset.jpg",
+      "date": "2026-01-01",
+      "readTime": "11 min read",
+      "featured": false,
+      "tags": ["Night Photography", "Stars", "Milky Way"]
+    },
+    {
+      "id": 8,
+      "slug": "street-photography-guide",
+      "title": "Street Photography: The Art of Capturing Daily Life",
+      "excerpt": "Discover the secrets of street photography and how to document spontaneous moments in everyday life.",
+      "content": "Street photography is the art of capturing life as it is. Fleeting moments, honest expressions, and human stories happening before us every day.\n\n## The Right Camera\n\nA small, inconspicuous camera is best. A smartphone or a small mirrorless camera. Avoid bulky gear that attracts attention.\n\n## Be Invisible\n\nWear normal clothes. Move slowly and confidently. Don’t act like a photographer—be part of the scene. People ignore those who look natural.\n\n## Anticipation and Patience\n\nA great photo requires waiting for the right moment. Find beautiful lighting or an interesting background, then wait for the right person to enter.\n\n## Respect Privacy\n\nStreet photography is not intrusion. Be respectful. If someone asks not to be photographed, respect their wish. Avoid photographing children without permission.\n\n## Storytelling\n\nA good photo tells a story. Look for human interactions, contrasts, and emotions. Context and environment are part of the story.\n\n## Courage\n\nFear of approaching is natural but it's a barrier. The closer you get, the stronger the photo. Practice until approaching becomes natural.\n\n## Conclusion\n\nStreet photography teaches you to see beauty in the ordinary. Go out with your camera today and explore your city with new eyes.",
+      "category": "Portrait",
+      "author": {
+        "name": "Nader Saeed",
+        "avatar": "...",
+        "role": "Street Photographer"
+      },
+      "image": "/portrait.jpg",
+      "date": "2025-12-28",
+      "readTime": "7 min read",
+      "featured": false,
+      "tags": ["Street Photography", "Documentation", "Daily Life"]
+    },
+    {
+      "id": 9,
+      "slug": "food-photography-basics",
+      "title": "Food Photography: How to Make Your Dishes Look Delicious",
+      "excerpt": "Learn professional food photography techniques to create images that spark appetite and catch the eye.",
+      "content": "Food photography is an art that combines cooking and photography. The goal is to make the viewer crave the dish through the image alone.\n\n## Natural Lighting\n\nSoft natural light is best for food photography. Place the dish near a large window. Use a white reflector to fill in shadows.\n\n## Shooting Angles\n\nThree main angles: directly from above (90°) for flat dishes, 45° for dishes with height, and eye level for drinks and layers.\n\n## Dish Styling\n\nPresentation is very important. Use simple plates that don't compete with the food. Add complementary decor elements: fresh herbs, fabric, wooden tools.\n\n## Coordinating Colors\n\nColors affect appetite. Green and red enhance appetite. Blue decreases it. Choose background and accessory colors carefully.\n\n## Speed is Key\n\nFood loses its appeal quickly. Ice cream melts, steam disappears. Prepare everything in advance and shoot fast.\n\n## Pro Tricks\n\nA spray of water on vegetables makes them look fresh. Oil gives a shine. Glycerin spray creates stable water droplets.\n\n## Conclusion\n\nFood photography requires practice. Start with your daily meals and develop your skills gradually.",
+      "category": "Techniques",
+      "author": {
+        "name": "Hani Al-Shammari",
+        "avatar": "...",
+        "role": "Food Photographer"
+      },
+      "image": "/beautiful-nature-mountain-scenery-with-flowers-free-photo.webp",
+      "date": "2025-12-25",
+      "readTime": "8 min read",
+      "featured": false,
+      "tags": ["Food Photography", "Styling", "Lighting"]
+    },
+    {
+      "id": 10,
+      "slug": "wildlife-photography-tips",
+      "title": "Wildlife Photography: How to Capture the Wonders of Nature",
+      "excerpt": "A comprehensive guide to photographing animals in their natural habitat with tips for gear and techniques.",
+      "content": "Wildlife photography is an exciting challenge that combines adventure and art. Every successful photo is the result of hours of waiting and patience.\n\n## Essential Gear\n\nA long telephoto lens (200-600mm) is necessary to get close without disturbing the animals. A monopod or tripod for stability. A camera with fast focus.\n\n## Understanding Animal Behavior\n\nStudy the animal you want to photograph. Know its activity times, locations, and behaviors. This knowledge helps you anticipate the perfect moment.\n\n## Patience and Waiting\n\nWildlife doesn't wait for you. You might spend hours without result. Enjoy the time in nature and consider every shot a reward.\n\n## Respect the Animals\n\nDon't get too close. Don't feed the animals. Don't disturb them to get a photo. The animal's well-being is more important than any photo.\n\n## Lighting and Timing\n\nEarly morning and evening are the best times. Animals are more active and the light is more beautiful. Avoid midday.\n\n## Camera Settings\n\nHigh shutter speed (1/500 or faster) to freeze motion. Continuous focus (AF-C) to track the animal. Burst mode for fast moments.\n\n## Conclusion\n\nWildlife photography is a long journey of learning. Every day in nature teaches you something new about the animal world.",
+      "category": "Landscape",
+      "author": {
+        "name": "Omar Al-Rashed",
+        "avatar": "...",
+        "role": "Wildlife Photographer"
+      },
+      "image": "/cheetah.avif",
+      "date": "2025-12-22",
+      "readTime": "10 min read",
+      "featured": false,
+      "tags": ["Wildlife", "Nature", "Animals"]
+    },
+    {
+      "id": 11,
+      "slug": "black-white-photography",
+      "title": "Black and White Photography: The Art of Light and Shadow",
+      "excerpt": "Discover the beauty of monochrome photography and how to create powerful images without colors.",
+      "content": "Black and white photography strips the image of colors to reveal its essence: light, shadow, shape, and emotion.\n\n## Why Black and White?\n\nRemoving color removes distraction and focuses attention on the core elements: composition, texture, contrast, and expression. Some scenes speak more powerfully without color.\n\n## When to Choose Black and White\n\nScenes with high contrast, rich texture, and strong shapes. Emotional portraits. Architectural scenes. Dramatic weather.\n\n## Thinking in Black and White\n\nLearn to see the scene in shades of gray. What will become white? Black? Middle gray? This vision comes with practice.\n\n## Correct Exposure\n\nControlling the range of gray tones is important. Use the histogram to ensure there is detail in the whites and blacks. Avoid overexposure.\n\n## Post-Processing\n\nConverting to black and white is not just desaturating. Control how each color turns into a gray tone. Try virtual filters.\n\n## Inspiration\n\nStudy the work of black and white giants: Ansel Adams, Henri Cartier-Bresson, Sebastião Salgado. Learn from their unique vision.\n\n## Conclusion\n\nBlack and white is not an absence of color, but a strong presence of light. Try it and discover a new world of beauty.",
+      "category": "Techniques",
+      "author": {
+        "name": "Faris Al-Ali",
+        "avatar": "...",
+        "role": "Photographic Artist"
+      },
+      "image": "/portrait.jpg",
+      "date": "2025-12-20",
+      "readTime": "9 min read",
+      "featured": false,
+      "tags": ["Black and White", "Contrast", "Art"]
+    },
+    {
+      "id": 12,
+      "slug": "photo-editing-lightroom",
+      "title": "Basics of Photo Editing in Lightroom",
+      "excerpt": "Learn how to use Adobe Lightroom to improve your photos and create a unique visual style.",
+      "content": "Lightroom is the gold standard for photo editing. Whether you are a beginner or a professional, this software provides everything you need.\n\n## Import and Organize\n\nStart by creating an effective organization system. Use keywords, ratings, and collections. Good organization saves hours later.\n\n## Basic Adjustments\n\nStart by correcting exposure and white balance. Then contrast, highlights, and shadows. These basic adjustments improve most photos.\n\n## Tone Curve\n\nA powerful tool for precise control over contrast and colors. A light S-curve adds depth. Learn to use individual RGB curves.\n\n## HSL and Color\n\nControl each color individually: its saturation, brightness, and hue. This gives you full creative control over the look of the photo.\n\n## Sharpness and Noise Reduction\n\nEvery photo needs some sharpness. Reduce noise in high ISO photos. Balance is important—don't overdo it.\n\n## Personal Style\n\nDevelop a distinctive visual style. Save it as a Preset and use it as a starting point. Your style distinguishes your work from others.\n\n## Conclusion\n\nPhoto editing is an essential part of digital photography. Learning Lightroom is an investment that will stay with you throughout your photographic journey.",
+      "category": "Equipment",
+      "author": {
+        "name": "Sami Al-Harbi",
+        "avatar": "...",
+        "role": "Photo Editing Expert"
+      },
+      "image": "/sunset.jpg",
+      "date": "2025-12-18",
+      "readTime": "12 min read",
+      "featured": false,
+      "tags": ["Lightroom", "Photo Editing", "Software"]
+    },
+    {
+      "id": 13,
+      "slug": "macro-photography-world",
+      "title": "World of Macro Photography: Discover Hidden Details",
+      "excerpt": "Dive into the world of close-up photography and discover the beauty of small details that we miss with the naked eye.",
+      "content": "Macro photography reveals a hidden world of beauty. Dewdrops, insect eyes, flower petals—details the naked eye cannot see.\n\n## Specialized Gear\n\nA true macro lens (1:1 ratio) is best. Alternative: extension tubes or close-up lenses. Ring lighting is very useful.\n\n## Depth of Field Challenges\n\nDepth of field is very shallow in macro. Even f/16 might not be enough. Technique: Focus Stacking—several photos with different focus points merged into one.\n\n## Precise Lighting\n\nDiffused natural light is ideal. Use small reflectors. Macro flash or LED provides more control. Avoid harsh shadows.\n\n## Absolute Stability\n\nAny vibration destroys the photo. A heavy tripod, remote control, mirror lock-up. Some photographers hold their breath!\n\n## Finding Subjects\n\nNature is full of subjects. Insects in the early morning (slow from the cold), flowers after rain, autumn leaves. Look down more.\n\n## Patience and Persistence\n\nMacro requires exceptional patience. The insect flies away, the wind moves the flower. Keep trying.\n\n## Conclusion\n\nMacro changes how you see the world. Suddenly, your garden becomes a tropical forest full of wonders.",
+      "category": "Techniques",
+      "author": {
+        "name": "Rami Al-Khatib",
+        "avatar": "...",
+        "role": "Macro Photographer"
+      },
+      "image": "/equipment.jpg",
+      "date": "2025-12-15",
+      "readTime": "10 min read",
+      "featured": false,
+      "tags": ["Macro", "Details", "Insects"]
+    },
+    {
+      "id": 14,
+      "slug": "long-exposure-photography",
+      "title": "Long Exposure: How to Photograph Motion and Time",
+      "excerpt": "Learn long exposure techniques to create creative images that show motion in a magical artistic way.",
+      "content": "Long exposure turns seconds into artistic paintings. Water becomes silk, cars become light trails, and clouds become streaks in the sky.\n\n## Essential Gear\n\nA stable tripod is fundamental. ND filters to reduce light during the day. A remote control to avoid camera shake.\n\n## Calculating Exposure\n\nA 10-stop ND filter extends exposure 1000 times. If natural exposure is 1/125, it becomes 8 seconds. Use calculator apps.\n\n## Ideal Subjects\n\nWaterfalls and rivers turn to silk. Car lights create trails. Moving clouds add drama. The sea becomes mist.\n\n## Focusing before the Filter\n\nFocus before putting on the dark ND filter. The camera cannot see through it. Use manual focus and don’t change it after placing the filter.\n\n## Experimentation and Learning\n\nThere is no perfect exposure for every scene. Try different times. Review results on screen. Adjust and repeat.\n\n## Creativity without Limits\n\nTry shooting at different times: sunset, blue hour, night. Every time gives different results.\n\n## Conclusion\n\nLong exposure teaches you to see the world differently. Time becomes a material you shape with your creativity.",
+      "category": "Lighting",
+      "author": {
+        "name": "Bassem Al-Masri",
+        "avatar": "...",
+        "role": "Fine Art Photographer"
+      },
+      "image": "/portrait.jpg",
+      "date": "2025-12-12",
+      "readTime": "8 min read",
+      "featured": false,
+      "tags": ["Long Exposure", "ND Filter", "Creativity"]
+    },
+    {
+      "id": 15,
+      "slug": "wedding-photography-guide",
+      "title": "Wedding Photography: The Professional's Guide",
+      "excerpt": "Learn the basics of wedding photography from preparation to final photo delivery.",
+      "content": "Wedding photography is a huge responsibility. A day that doesn't repeat, moments that don't return, and memories that stay forever. The pressure is high but the reward is greater.\n\n## Preparation\n\nMeet with the couple. Understand their expectations and vision. Visit the location in advance. Know the day's schedule in detail.\n\n## Gear and Backup\n\nAt least two cameras. Diverse lenses (24-70, 70-200, 35, 85). Multiple flashes. Extra batteries and memory cards. There is no room for failure.\n\n## Key Moments\n\nPreparations, the entrance, the first kiss, the first dance, cake cutting, bouquet toss. Be ready for every moment and don't miss any.\n\n## Working with Light\n\nChurches and halls often have difficult lighting. Learn to use bounce flash. Look for natural light sources.\n\n## Dealing with People\n\nYou are the director for group photo sessions. Be firm but gentle. Know the names of important family members.\n\n## Processing and Delivery\n\nThousands of photos need sorting and editing. Set a realistic timeline. Delivering on time builds your reputation.\n\n## Conclusion\n\nWedding photography combines all photography skills. It's a big challenge but also an opportunity to create art that lasts for generations.",
+      "category": "Portrait",
+      "author": {
+        "name": "Mansour Al-Zahrani",
+        "avatar": "...",
+        "role": "Wedding Photographer"
+      },
+      "image": "/green.avif",
+      "date": "2025-12-10",
+      "readTime": "11 min read",
+      "featured": false,
+      "tags": ["Wedding", "Events", "Professional"]
+    },
+    {
+      "id": 16,
+      "slug": "drone-photography-basics",
+      "title": "Drone Photography: A New Perspective on the World",
+      "excerpt": "Discover the world of aerial photography and learn the basics of using drones to capture images from unique angles.",
+      "content": "Drone photography opens new horizons. Angles that were once impossible are now within your reach. A bird's eye view reveals hidden beauty.\n\n## Choosing the Right Drone\n\nDJI leads the market with models like Mini, Air, and Mavic. Camera, flight time, and stability are important factors. Start with a beginner drone.\n\n## Laws and Regulations\n\nKnow the laws of your country. Most countries require registration and a license. Forbidden zones around airports and government facilities. Ignorance of the law is no excuse.\n\n## Control and Flight\n\nPractice in open areas first. Learn to take off and land smoothly. Understand different flight modes. Practice makes perfect.\n\n## Composition from Above\n\nPatterns and shapes look different from above. Look for symmetry, leading lines, and contrasts. Shadows become composition elements.\n\n## Timing and Lighting\n\nGolden hour from the air is more magical. Long shadows add depth. A cloudy day gives good even lighting.\n\n## Safety First\n\nDon't fly over people. Always monitor the battery. Return home before power runs out. Stormy weather is dangerous.\n\n## Conclusion\n\nA drone is a powerful creative tool. Use it responsibly and discover a new world of beauty.",
+      "category": "Equipment",
+      "author": {
+        "name": "Faisal Al-Dossari",
+        "avatar": "...",
+        "role": "Aerial Photographer"
+      },
+      "image": "/equipment.jpg",
+      "date": "2025-12-08",
+      "readTime": "9 min read",
+      "featured": false,
+      "tags": ["Drone", "Aerial Photography", "DJI"]
+    },
+    {
+      "id": 17,
+      "slug": "product-photography-essentials",
+      "title": "Product Photography: Commercial Basics",
+      "excerpt": "Learn how to photograph products professionally for your online store or commercial clients.",
+      "content": "Product photography is an art that combines technical precision and visual creativity. A good product photo sells itself.\n\n## Studio Setup\n\nYou don't need a huge studio. A white table, white or gray background, and good lighting are enough to start. A Light Box is an excellent option for small products.\n\n## Perfect Lighting\n\nSoft diffused lighting removes harsh shadows. Use a softbox or white sheets to soften the light. Side lighting highlights texture and details.\n\n## Background and Styling\n\nA clean white background is the e-commerce standard. But don't be afraid to experiment: wood, marble, or fabrics can add personality to the product.\n\n## Multiple Angles\n\nPhotograph the product from several angles: front, side, top, and close-up details. The customer wants to see everything before buying.\n\n## Editing and Retouching\n\nRemoving dust and small defects is necessary. Correct colors to match the real product. Consistency in style across all products.\n\n## Conclusion\n\nProduct photography is an investment that returns many times over. Professional photos mean more trust and higher sales.",
+      "category": "Techniques",
+      "author": {
+        "name": "Loay Al-Saleh",
+        "avatar": "...",
+        "role": "Commercial Photographer"
+      },
+      "image": "/equipment.jpg",
+      "date": "2025-12-05",
+      "readTime": "8 min read",
+      "featured": false,
+      "tags": ["Product Photography", "Commercial", "Studio"]
+    },
+    {
+      "id": 18,
+      "slug": "architecture-photography",
+      "title": "Architecture Photography: How to Capture the Soul of Buildings",
+      "excerpt": "Discover architectural photography techniques to highlight buildings in an artistic way that brings out their beauty and details.",
+      "content": "Architecture photography turns buildings into works of art. Lines, shapes, light, and shadow dance together to create captivating images.\n\n## The Right Lenses\n\nA wide-angle lens (16-35mm) is essential for capturing full buildings. A Tilt-Shift lens corrects distortion and keeps lines straight. Telephoto for facade details.\n\n## Dealing with Distortion\n\nSlanted lines are a common problem. Shoot from mid-height of the building if possible. Or correct distortion in post-processing.\n\n## Lighting and Timing\n\nSide light highlights texture and depth. Blue hour is perfect for lit buildings. A cloudy day gives soft even lighting.\n\n## Lines and Shapes\n\nLook for repeating patterns, symmetry, and leading lines. Architecture is rich in natural composition elements.\n\n## Architectural Details\n\nDon't settle for the wide shot. Get close to details: windows, columns, ornaments, stairs. Every detail tells a story.\n\n## Conclusion\n\nArchitecture photography teaches you to see beauty in the familiar. Every building has a personality waiting to be discovered.",
+      "category": "Landscape",
+      "author": {
+        "name": "Tariq Al-Nuaimi",
+        "avatar": "...",
+        "role": "Architectural Photographer"
+      },
+      "image": "/sunset.jpg",
+      "date": "2025-12-02",
+      "readTime": "9 min read",
+      "featured": false,
+      "tags": ["Architecture", "Buildings", "Engineering"]
+    },
+    {
+      "id": 19,
+      "slug": "sports-action-photography",
+      "title": "Sports and Action Photography: Freezing the Decisive Moment",
+      "excerpt": "Learn techniques for photographing sporting events and fast action with professional clarity and accuracy.",
+      "content": "Sports photography requires quick reflexes and the right gear. The moment of victory or defeat happens in a fraction of a second.\n\n## Fast Gear\n\nA camera with fast autofocus and high burst rate (10+ fps). Fast telephoto lenses (70-200 f/2.8, 400 f/2.8). Fast memory cards.\n\n## Camera Settings\n\nShutter speed of 1/1000s minimum to freeze motion. Continuous focus (AF-C) with tracking. Auto ISO with a cap. Burst mode.\n\n## Anticipating Action\n\nKnow the game. Anticipate where the decisive moment will be. Pre-focus on that point. Experience builds this intuition.\n\n## Location and Angle\n\nLook for a location that offers a clean background. Sunlight behind or to your side. A low angle makes the athlete look more powerful.\n\n## Expressions and Emotions\n\nIt’s not just the action that's important. Look for moments of emotion: joy, pain, concentration. These are the photos that stay.\n\n## Conclusion\n\nSports photography is a marathon, not a sprint. Every match is an opportunity to learn and improve. Keep trying.",
+      "category": "Portrait",
+      "author": {
+        "name": "Ahmed Al-Shehri",
+        "avatar": "...",
+        "role": "Sports Photographer"
+      },
+      "image": "/green.avif",
+      "date": "2025-11-28",
+      "readTime": "10 min read",
+      "featured": false,
+      "tags": ["Sports Photography", "Action", "Dynamic"]
+    }
+  ]
+}

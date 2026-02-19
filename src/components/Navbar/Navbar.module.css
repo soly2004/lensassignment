@@ -1,0 +1,38 @@
+.startR{
+   background-color:rgb(255, 111, 0);
+
+}
+.list NavLink{
+list-style: none !important;
+color:white !important;
+}
+.name{
+   color:orange;
+   font-size:10px;
+}
+.yellOrange{
+    color:orange;
+    font-size:25px;
+}
+:global(.active){
+   background-color:rgb(237, 97, 4) !important;
+   border-radius:40%;
+   color:white !important;
+   padding:8px 12px;
+}
+.textColor{
+   color:grey ;
+   font-size:12px;
+}
+.start{
+   color:white !important;
+   font-size:15px;
+  text-decoration:none !important;
+}
+.start:active{
+   background-color:transparent !important;
+}
+.pillColor{
+   background-color:rgba(21, 21, 21, 0.8);
+   padding:5px 5px;
+}

@@ -1,0 +1,9 @@
+.categ{
+    background-color:rgba(53, 53, 54, 0.4);
+    border:solid 1px rgba(87, 86, 86, 0.5);
+    font-size:13px;
+    color:grey;
+}
+.active{
+    color:white !important;
+}
